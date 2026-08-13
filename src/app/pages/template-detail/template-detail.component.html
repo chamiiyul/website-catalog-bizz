@@ -1,0 +1,90 @@
+<ng-container *ngIf="template() as t">
+  <section class="detail-header">
+    <div class="container">
+      <a routerLink="/templates" class="back-link"><i class="pi pi-arrow-left"></i> Back to Templates</a>
+      <div class="detail-header__row">
+        <div>
+          <span class="eyebrow">{{ t.category }}</span>
+          <h1>{{ t.name }}</h1>
+          <p class="tagline">{{ t.tagline }}</p>
+        </div>
+        <div class="detail-header__actions">
+          <span class="price">from &#36;{{ t.startingPrice }}</span>
+          <div class="detail-header__buttons">
+            <a [href]="t.demoUrl" target="_blank" rel="noopener">
+              <p-button label="View Live Demo" icon="pi pi-external-link" styleClass="btn-outline"></p-button>
+            </a>
+            <p-button label="Get This Website" styleClass="btn-primary" (onClick)="goToContact()"></p-button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section gallery">
+    <div class="container">
+      <div class="gallery__main">
+        <img [src]="t.galleryImages[activeImage()]" [alt]="t.name + ' preview ' + (activeImage() + 1)" />
+      </div>
+      <div class="gallery__thumbs">
+        <button
+          *ngFor="let img of t.galleryImages; let i = index"
+          class="gallery__thumb"
+          [class.gallery__thumb--active]="activeImage() === i"
+          (click)="selectImage(i)">
+          <img [src]="img" [alt]="t.name + ' thumbnail ' + (i + 1)" loading="lazy" />
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section detail-body">
+    <div class="container detail-body__grid">
+      <div class="detail-body__main">
+        <h2>About This Template</h2>
+        <p>{{ t.description }}</p>
+
+        <h3>Features</h3>
+        <ul class="feature-list">
+          <li *ngFor="let f of t.features"><i class="pi pi-check"></i>{{ f }}</li>
+        </ul>
+
+        <h3>Technologies</h3>
+        <div class="tech-list">
+          <span *ngFor="let tech of t.technologies" class="tech-pill">{{ tech }}</span>
+        </div>
+
+        <h3>Frequently Asked Questions</h3>
+        <p-accordion>
+          <p-accordionTab *ngFor="let item of t.faq" [header]="item.question">
+            <p>{{ item.answer }}</p>
+          </p-accordionTab>
+        </p-accordion>
+      </div>
+
+      <aside class="detail-body__side">
+        <div class="order-card">
+          <h4>Get This Website</h4>
+          <p>Starting at</p>
+          <div class="order-card__price">&#36;{{ t.startingPrice }}</div>
+          <p-button label="Get This Website" styleClass="btn-primary" [style]="{ width: '100%' }" (onClick)="goToContact()"></p-button>
+          <a [href]="t.demoUrl" target="_blank" rel="noopener" class="order-card__demo">
+            <i class="pi pi-external-link"></i> View Live Demo
+          </a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section related" *ngIf="relatedTemplates().length">
+    <div class="container">
+      <h2>You Might Also Like</h2>
+      <div class="related__grid">
+        <a *ngFor="let r of relatedTemplates()" [routerLink]="['/templates', r.slug]" class="related__card">
+          <img [src]="r.previewImage" [alt]="r.name" loading="lazy" />
+          <span>{{ r.name }}</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</ng-container>

@@ -1,0 +1,7 @@
+<section class="cta">
+    <div class="container cta__inner">
+        <h2>{{ headline }}</h2>
+        <p *ngIf="subtext">{{ subtext }}</p>
+        <p-button [label]="buttonLabel" styleClass="btn-primary btn-lg" [routerLink]="buttonLink"></p-button>
+    </div>
+</section>

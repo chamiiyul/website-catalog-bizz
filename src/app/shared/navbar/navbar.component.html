@@ -1,0 +1,31 @@
+<header class="navbar">
+    <div class="container navbar__inner">
+        <a routerLink="/" class="navbar__brand">Syahm Web Studio</a>
+
+        <nav class="navbar__links">
+            <a routerLink="/templates" routerLinkActive="active">Templates</a>
+            <a routerLink="/pricing" routerLinkActive="active">Pricing</a>
+            <a routerLink="/how-it-works" routerLinkActive="active">How It Works</a>
+            <a routerLink="/contact" routerLinkActive="active">Contact</a>
+        </nav>
+
+        <div class="navbar__cta">
+            <p-button label="Browse Templates" styleClass="btn-primary" routerLink="/templates"></p-button>
+        </div>
+
+        <button class="navbar__burger" (click)="mobileOpen.set(true)" aria-label="Open menu">
+            <i class="pi pi-bars"></i>
+        </button>
+    </div>
+</header>
+
+<p-drawer [(visible)]="mobileOpenState" position="right" [style]="{ width: '78vw' }">
+    <div class="mobile-menu">
+        <a routerLink="/templates" (click)="mobileOpen.set(false)">Templates</a>
+        <a routerLink="/pricing" (click)="mobileOpen.set(false)">Pricing</a>
+        <a routerLink="/how-it-works" (click)="mobileOpen.set(false)">How It Works</a>
+        <a routerLink="/contact" (click)="mobileOpen.set(false)">Contact</a>
+        <p-button label="Browse Templates" styleClass="btn-primary" routerLink="/templates"
+            (onClick)="mobileOpen.set(false)"></p-button>
+    </div>
+</p-drawer>

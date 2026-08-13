@@ -1,0 +1,77 @@
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(0, 0, 0, 0.9);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.navbar__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+}
+
+.navbar__brand {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: -0.02em;
+}
+
+.navbar__links {
+    display: flex;
+    gap: 32px;
+}
+
+.navbar__links a {
+    font-size: 14.5px;
+    font-weight: 500;
+    color: var(--color-text-muted);
+}
+
+.navbar__links a.active,
+.navbar__links a:hover {
+    color: var(--color-text);
+}
+
+.navbar__burger {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.mobile-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-top: 24px;
+    font-size: 17px;
+    font-weight: 500;
+    // background: #000;
+}
+
+// :host ::ng-deep .p-drawer-header{
+//     background: #000 !important;
+// }
+
+// :host ::ng-deep .p-drawer {
+//     background: #000 !important;
+// }
+
+@media (max-width: 900px) {
+
+    .navbar__links,
+    .navbar__cta {
+        display: none;
+    }
+
+    .navbar__burger {
+        display: block;
+    }
+}

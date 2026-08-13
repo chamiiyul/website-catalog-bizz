@@ -1,0 +1,33 @@
+<section class="hiw-header">
+  <div class="container">
+    <span class="eyebrow">Process</span>
+    <h1>How It Works</h1>
+    <p>From choosing a template to going live — here's exactly what to expect.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="timeline">
+      <div class="timeline__item" *ngFor="let s of steps">
+        <div class="timeline__marker">
+          <span>{{ s.number }}</span>
+        </div>
+        <div class="timeline__content">
+          <i class="pi {{ s.icon }}"></i>
+          <h3>{{ s.title }}</h3>
+          <p>{{ s.text }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<app-cta-section
+  headline="Ready to Start?"
+  subtext="Pick a template and let's get your website customized and launched."
+  buttonLabel="Browse Templates"
+  buttonLink="/templates">
+</app-cta-section>
+
+<div style="height: 88px"></div>

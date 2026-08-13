@@ -1,0 +1,139 @@
+{
+  "hash": "2f304640",
+  "configHash": "520d5dc0",
+  "lockfileHash": "a1166e7f",
+  "browserHash": "2260f51b",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "75ac8452",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "d4512cb6",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "9d6173ec",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "2e61b1e7",
+      "needsInterop": false
+    },
+    "@angular/platform-browser/animations": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/animations.mjs",
+      "file": "@angular_platform-browser_animations.js",
+      "fileHash": "fa873350",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "d663bb49",
+      "needsInterop": false
+    },
+    "@primeng/themes/aura": {
+      "src": "../../../../../../node_modules/@primeng/themes/aura/index.mjs",
+      "file": "@primeng_themes_aura.js",
+      "fileHash": "82090892",
+      "needsInterop": false
+    },
+    "primeng/accordion": {
+      "src": "../../../../../../node_modules/primeng/fesm2022/primeng-accordion.mjs",
+      "file": "primeng_accordion.js",
+      "fileHash": "0bee2934",
+      "needsInterop": false
+    },
+    "primeng/button": {
+      "src": "../../../../../../node_modules/primeng/fesm2022/primeng-button.mjs",
+      "file": "primeng_button.js",
+      "fileHash": "8d026f43",
+      "needsInterop": false
+    },
+    "primeng/config": {
+      "src": "../../../../../../node_modules/primeng/fesm2022/primeng-config.mjs",
+      "file": "primeng_config.js",
+      "fileHash": "c49f98d1",
+      "needsInterop": false
+    },
+    "primeng/drawer": {
+      "src": "../../../../../../node_modules/primeng/fesm2022/primeng-drawer.mjs",
+      "file": "primeng_drawer.js",
+      "fileHash": "6e165d4d",
+      "needsInterop": false
+    },
+    "primeng/inputtext": {
+      "src": "../../../../../../node_modules/primeng/fesm2022/primeng-inputtext.mjs",
+      "file": "primeng_inputtext.js",
+      "fileHash": "31879f8e",
+      "needsInterop": false
+    },
+    "primeng/select": {
+      "src": "../../../../../../node_modules/primeng/fesm2022/primeng-select.mjs",
+      "file": "primeng_select.js",
+      "fileHash": "340c9063",
+      "needsInterop": false
+    },
+    "primeng/tag": {
+      "src": "../../../../../../node_modules/primeng/fesm2022/primeng-tag.mjs",
+      "file": "primeng_tag.js",
+      "fileHash": "f1308d2f",
+      "needsInterop": false
+    },
+    "primeng/textarea": {
+      "src": "../../../../../../node_modules/primeng/fesm2022/primeng-textarea.mjs",
+      "file": "primeng_textarea.js",
+      "fileHash": "b701f0b2",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-CKM73Z3R": {
+      "file": "chunk-CKM73Z3R.js"
+    },
+    "chunk-JORDFYYM": {
+      "file": "chunk-JORDFYYM.js"
+    },
+    "chunk-LCIVT6QM": {
+      "file": "chunk-LCIVT6QM.js"
+    },
+    "chunk-DMMM3PWV": {
+      "file": "chunk-DMMM3PWV.js"
+    },
+    "chunk-VDC47AFG": {
+      "file": "chunk-VDC47AFG.js"
+    },
+    "chunk-OEIBQVKH": {
+      "file": "chunk-OEIBQVKH.js"
+    },
+    "chunk-34HO6WS6": {
+      "file": "chunk-34HO6WS6.js"
+    },
+    "chunk-MCAK4OX6": {
+      "file": "chunk-MCAK4OX6.js"
+    },
+    "chunk-ODANU735": {
+      "file": "chunk-ODANU735.js"
+    },
+    "chunk-IFQTCAWZ": {
+      "file": "chunk-IFQTCAWZ.js"
+    },
+    "chunk-KJYG5M5W": {
+      "file": "chunk-KJYG5M5W.js"
+    },
+    "chunk-7RPHVZLQ": {
+      "file": "chunk-7RPHVZLQ.js"
+    },
+    "chunk-WDMUDEB6": {
+      "file": "chunk-WDMUDEB6.js"
+    }
+  }
+}

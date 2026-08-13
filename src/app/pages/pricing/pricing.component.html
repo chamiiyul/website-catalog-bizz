@@ -1,0 +1,39 @@
+<section class="pricing-header">
+  <div class="container">
+    <span class="eyebrow">Pricing</span>
+    <h1>Simple, Transparent Pricing</h1>
+    <p>Choose the package that fits your business. No hidden fees, no surprises.</p>
+  </div>
+</section>
+
+<section class="section pricing">
+  <div class="container pricing__grid">
+    <div class="plan" *ngFor="let plan of plans" [class.plan--highlighted]="plan.highlighted">
+      <span class="plan__badge" *ngIf="plan.highlighted">Most Popular</span>
+      <h3>{{ plan.name }}</h3>
+      <p class="plan__desc">{{ plan.description }}</p>
+      <div class="plan__price">
+        <span class="plan__amount">&#36;{{ plan.price }}</span>
+        <span class="plan__period">{{ plan.period }}</span>
+      </div>
+      <ul class="plan__features">
+        <li *ngFor="let f of plan.features"><i class="pi pi-check"></i>{{ f }}</li>
+      </ul>
+      <p-button
+        [label]="plan.cta"
+        [styleClass]="plan.highlighted ? 'btn-primary' : 'btn-outline'"
+        [style]="{ width: '100%' }"
+        (onClick)="choosePlan(plan.name)">
+      </p-button>
+    </div>
+  </div>
+</section>
+
+<app-cta-section
+  headline="Not sure which package fits?"
+  subtext="Reach out and we'll help you pick the right option for your business."
+  buttonLabel="Contact Us"
+  buttonLink="/contact">
+</app-cta-section>
+
+<div style="height: 88px"></div>

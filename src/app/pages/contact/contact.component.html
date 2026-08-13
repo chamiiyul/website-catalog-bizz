@@ -1,0 +1,100 @@
+<section class="contact-header">
+  <div class="container">
+    <span class="eyebrow">Contact</span>
+    <h1>Let's Build Your Website</h1>
+    <p>Tell us about your business and the template you like. We'll get back to you within 24 hours.</p>
+  </div>
+</section>
+
+<section class="section contact">
+  <div class="container contact__grid">
+    <div class="contact__form-wrap" *ngIf="!submitted(); else thankYou">
+      <form [formGroup]="form" (ngSubmit)="onSubmit()" class="contact-form">
+        <div class="field">
+          <label for="name">Full Name *</label>
+          <input id="name" type="text" pInputText formControlName="name" placeholder="Jane Doe" />
+        </div>
+
+        <div class="field">
+          <label for="email">Email *</label>
+          <input id="email" type="email" pInputText formControlName="email" placeholder="jane@business.com" />
+        </div>
+
+        <div class="field">
+          <label for="whatsapp">WhatsApp Number *</label>
+          <input id="whatsapp" type="text" pInputText formControlName="whatsapp" placeholder="+1 555 000 0000" />
+        </div>
+
+        <div class="field">
+          <label for="businessName">Business Name</label>
+          <input id="businessName" type="text" pInputText formControlName="businessName" placeholder="Your Business Name" />
+        </div>
+
+        <div class="field">
+          <label for="template">Selected Template</label>
+          <p-select
+            inputId="template"
+            [options]="templateOptions"
+            optionLabel="label"
+            optionValue="value"
+            formControlName="template"
+            placeholder="Select a template"
+            [style]="{ width: '100%' }">
+          </p-select>
+        </div>
+
+        <div class="field">
+          <label for="package">Package</label>
+          <p-select
+            inputId="package"
+            [options]="packageOptions"
+            optionLabel="label"
+            optionValue="value"
+            formControlName="package"
+            placeholder="Select a package"
+            [style]="{ width: '100%' }">
+          </p-select>
+        </div>
+
+        <div class="field field--full">
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            pTextarea
+            rows="4"
+            formControlName="message"
+            placeholder="Tell us a bit about your business and goals..."></textarea>
+        </div>
+
+        <div class="field field--full">
+          <p-button label="Send Request" type="submit" styleClass="btn-primary" [style]="{ width: '100%' }"></p-button>
+        </div>
+      </form>
+
+      <a [href]="whatsappLink" target="_blank" rel="noopener" class="whatsapp-cta">
+        <i class="pi pi-whatsapp"></i>
+        Or chat with us directly on WhatsApp
+      </a>
+    </div>
+
+    <ng-template #thankYou>
+      <div class="thank-you">
+        <i class="pi pi-check-circle"></i>
+        <h2>Thanks — we got your request!</h2>
+        <p>Our team will reach out within 24 hours to get your website started.</p>
+        <a [href]="whatsappLink" target="_blank" rel="noopener" class="whatsapp-cta whatsapp-cta--solid">
+          <i class="pi pi-whatsapp"></i> Message us on WhatsApp now
+        </a>
+      </div>
+    </ng-template>
+
+    <aside class="contact__side">
+      <h3>Prefer to talk directly?</h3>
+      <p>Reach out on WhatsApp or email and we'll help you choose the right template and package.</p>
+      <div class="contact__info">
+        <div><i class="pi pi-envelope"></i> hello&#64;studioform.co</div>
+        <div><i class="pi pi-whatsapp"></i> +1 000 000 0000</div>
+      </div>
+    </aside>
+  </div>
+</section>

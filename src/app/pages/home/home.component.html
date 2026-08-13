@@ -1,0 +1,74 @@
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <h1>Launch Your Website Without Starting From Scratch.</h1>
+      <p>Choose a professionally designed website template, customize it for your business, and get online faster.</p>
+      <div class="hero__actions">
+        <p-button label="Browse Templates" styleClass="btn-primary btn-lg" routerLink="/templates"></p-button>
+        <p-button label="View Our Work" styleClass="btn-outline btn-lg" routerLink="/templates"></p-button>
+      </div>
+    </div>
+    <div class="hero__mockup">
+      <img class="hero__img hero__img--back" src="https://picsum.photos/seed/mock-back/560/400" alt="Landing page template preview" loading="lazy" />
+      <img class="hero__img hero__img--mid" src="https://picsum.photos/seed/mock-mid/560/400" alt="Landing page template preview" loading="lazy" />
+      <img class="hero__img hero__img--front" src="https://picsum.photos/seed/mock-front/560/400" alt="Landing page template preview" loading="lazy" />
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Catalog</span>
+      <h2>Featured Templates</h2>
+      <p>Six professionally designed templates, ready to be customized for your business.</p>
+    </div>
+    <div class="template-grid">
+      <app-template-card *ngFor="let t of featuredTemplates" [template]="t"></app-template-card>
+    </div>
+  </div>
+</section>
+
+<section class="section section--muted">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Process</span>
+      <h2>How It Works</h2>
+    </div>
+    <div class="steps">
+      <div class="step" *ngFor="let s of steps">
+        <span class="step__number">{{ s.number }}</span>
+        <i class="pi {{ s.icon }}"></i>
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.text }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Why Syahm Web Studio</span>
+      <h2>Why Choose Us</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-item" *ngFor="let w of whyUs">
+        <i class="pi {{ w.icon }}"></i>
+        <div>
+          <h4>{{ w.title }}</h4>
+          <p>{{ w.text }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<app-cta-section
+  headline="Ready to Get Your Business Online?"
+  subtext="Pick a template today and have your new website customized and ready to launch."
+  buttonLabel="Browse Templates"
+  buttonLink="/templates">
+</app-cta-section>
+
+<div style="height: 88px"></div>

@@ -1,0 +1,55 @@
+<section class="catalog-header">
+  <div class="container">
+    <span class="eyebrow">Catalog</span>
+    <h1>All Templates</h1>
+    <p>Browse our full collection of landing page templates, ready to be customized for your business.</p>
+  </div>
+</section>
+
+<section class="section catalog">
+  <div class="container">
+    <div class="catalog__toolbar">
+      <span class="p-input-icon-left search">
+        <i class="pi pi-search"></i>
+        <input
+          type="text"
+          pInputText
+          placeholder="Search templates..."
+          [ngModel]="searchTerm()"
+          (ngModelChange)="searchTerm.set($event)" />
+      </span>
+
+      <p-select
+        [options]="sortOptions"
+        optionLabel="label"
+        optionValue="value"
+        [ngModel]="sortBy()"
+        (ngModelChange)="sortBy.set($event)"
+        placeholder="Sort by">
+      </p-select>
+    </div>
+
+    <div class="catalog__filters">
+      <button
+        *ngFor="let c of categories"
+        class="filter-chip"
+        [class.filter-chip--active]="activeCategory() === c"
+        (click)="setCategory(c)">
+        {{ c }}
+      </button>
+    </div>
+
+    <p class="catalog__count">{{ filteredTemplates().length }} template(s) found</p>
+
+    <div class="template-grid" *ngIf="filteredTemplates().length; else empty">
+      <app-template-card *ngFor="let t of filteredTemplates()" [template]="t"></app-template-card>
+    </div>
+
+    <ng-template #empty>
+      <div class="catalog__empty">
+        <i class="pi pi-inbox"></i>
+        <p>No templates match your search. Try a different keyword or category.</p>
+      </div>
+    </ng-template>
+  </div>
+</section>

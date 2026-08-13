@@ -1,0 +1,20 @@
+<article class="card">
+    <a [routerLink]="['/templates', template.slug]" class="card__media">
+        <img [src]="template.previewImage" [alt]="template.name + ' template preview'" loading="lazy" />
+        <p-tag [value]="template.category" styleClass="card__tag"></p-tag>
+    </a>
+    <div class="card__body">
+        <div class="card__head">
+            <h3>{{ template.name }}</h3>
+            <span class="card__price">from &#36;{{ template.startingPrice }}</span>
+        </div>
+        <p>{{ template.shortDescription }}</p>
+        <div class="card__actions">
+            <a [href]="template.demoUrl" target="_blank" rel="noopener" class="card__demo">
+                <i class="pi pi-external-link"></i> View Live Demo
+            </a>
+            <p-button label="View Details" styleClass="btn-outline p-button-sm"
+                [routerLink]="['/templates', template.slug]"></p-button>
+        </div>
+    </div>
+</article>
